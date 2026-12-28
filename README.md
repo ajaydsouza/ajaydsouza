@@ -31,6 +31,13 @@ WordPress, MySQL, performance, and long-term maintenance.
 
 ---
 
+## Coming soon
+
+- **[ISentThis](https://isentthis.com/):** Send it now, read it later. Keep clean copies of saved links to search, highlight and read offline.
+- **[Knowledge Base Cloud](https://webberzone.net/):** Hosted knowledge bases with every Knowledge Base Pro feature, across multiple sites.
+
+---
+
 ## Open-source plugins
 
 All plugins are listed here:  
