@@ -12,7 +12,6 @@ I am Ajay D'Souza. I've been blogging since 2003 and building WordPress plugins 
 I’ve been building WordPress plugins since 2005.
 
 Not themes.  
-Not SaaS wrappers.  
 Plugins that run on your server, scale with traffic, and keep data where it belongs.
 
 I care about correctness first, performance second, and configuration last.
